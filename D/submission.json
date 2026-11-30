@@ -1,0 +1,26 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "2A202603172",
+  "track": "D",
+  "status": "completed",
+  "protocol": {
+    "pool": "kitti-raw-2011_09_26-6drives-image_02",
+    "evaluation_unit": "scene",
+    "baseline": {
+      "name": "Đếm ảnh trước khi gộp",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Đếm cảnh sau gộp pHash (T=10, G=50) + trip_id",
+      "seed": null
+    },
+    "split_rule": "So sánh hai cách đếm trên cùng tập ảnh và cùng các ô; mỗi drive là một trip_id.",
+    "verification_rule": "Kiểm bằng mắt 15 cặp đã gộp và 15 cặp bị tách tại ranh giới (chọn bằng seed=16). Mỗi cặp kiểm một lần, chưa kiểm lại lần 2.",
+    "scene_basis": "estimate",
+    "coverage_axes": [
+      "loai_duong",
+      "co_nguoi"
+    ],
+    "grouping_rule": "Trong mỗi drive, frame đầu là anchor. Frame sau cùng cảnh nếu Hamming pHash so với anchor ≤ T và cách anchor ≤ G frame. Trùng SHA-256 luôn gộp."
+  }
+}

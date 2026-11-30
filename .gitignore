@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+kitti/
+**/pair_sheets/
+**/disagree_sheets/
+label_sheets/
+*.png
+*.jpg
+*.jpeg
+*.npy
+*.pth
+*.pt
+tmp/

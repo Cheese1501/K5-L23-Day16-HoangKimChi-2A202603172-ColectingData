@@ -1,0 +1,7 @@
+cell_id,target,n_images,n_scenes,gap_if_count_images,gap_scenes
+city_co,4,34,5,0,0
+city_khong,2,27,10,0,0
+residential_co,3,25,9,0,0
+residential_khong,2,25,12,0,0
+road_co,2,0,0,2,2
+road_khong,2,25,6,0,0
