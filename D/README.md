@@ -247,7 +247,7 @@ Lưu ý: nhãn kiểm bằng mắt phải lưu ra file riêng (`disagree_checked
 
 ## Demo và đóng góp
 
-**Đóng góp.** Bài làm một mình, toàn bộ các bước do tôi thực hiện. Có dùng trợ lý AI (Claude Code) để:
+**Đóng góp.** Bài lab nhóm, có dùng AI assistant để:
 - tải dữ liệu, chạy script,
 - gán nhãn `co_nguoi` và `near_duplicate` bằng cách xem từng ảnh,
 - tra cứu giấy phép trên trang KITTI,
