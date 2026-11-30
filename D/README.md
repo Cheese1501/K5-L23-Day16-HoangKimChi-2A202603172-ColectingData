@@ -1,6 +1,6 @@
 # Day 16 · Đề D · Tìm lỗ hổng độ phủ do ảnh gần trùng
 
-Bài làm cá nhân (mã `2A202603172`), dữ liệu KITTI raw, camera màu trái `image_02`.
+Bài làm lab Day 16, dữ liệu KITTI raw, camera màu trái `image_02`.
 
 Nộp toàn bộ thư mục `D/`: báo cáo này, `submission.json`, `data_manifest.csv`, `evidence/{quota,observations,pairs}.csv`, `results/`, `meta.csv`, `tools/` và `requirements.txt`. Không nộp ảnh KITTI, ảnh ghép, môi trường `.venv` hoặc trọng số mô hình.
 
