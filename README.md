@@ -1,6 +1,6 @@
 # Lab Day 16 – Thu thập dữ liệu nâng cao
 
-Bài làm cá nhân của Hoàng Kim Chi (`2A202603172`), đề D: phân tích độ phủ dữ liệu KITTI và phát hiện ảnh gần trùng bằng pHash, so sánh với embedding ResNet18, đề xuất kế hoạch thu thập bổ sung.
+Đề D: phân tích độ phủ dữ liệu KITTI và phát hiện ảnh gần trùng bằng pHash, so sánh với embedding ResNet18, đề xuất kế hoạch thu thập bổ sung.
 
 - [Báo cáo và hướng dẫn chạy lại](D/README.md)
 - [Thông tin bài nộp](D/submission.json)
